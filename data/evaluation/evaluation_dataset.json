@@ -1,0 +1,183 @@
+[
+  {
+    "question": "신림동에 회 맛집 있어?",
+    "expected_answer": "도하수산",
+    "category": "location_specific",
+    "difficulty": "easy"
+  },
+  {
+    "question": "서울대입구역 근처 카페 추천해줘",
+    "expected_keywords": [
+      "카페",
+      "서울대입구"
+    ],
+    "category": "recommendation",
+    "difficulty": "medium"
+  },
+  {
+    "question": "관악구에서 가성비 좋은 삼겹살집 어디야?",
+    "expected_keywords": [
+      "삼겹살",
+      "관악구"
+    ],
+    "category": "value_search",
+    "difficulty": "medium"
+  },
+  {
+    "question": "봉천동 맛집 전화번호 알려줘",
+    "expected_keywords": [
+      "전화",
+      "봉천동"
+    ],
+    "category": "information_retrieval",
+    "difficulty": "easy"
+  },
+  {
+    "question": "점심시간에 줄 안 서는 곳 있을까?",
+    "expected_keywords": [
+      "점심",
+      "대기"
+    ],
+    "category": "contextual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "관악구 일식 맛집 리스트 알려줘",
+    "expected_keywords": [
+      "일식",
+      "관악구"
+    ],
+    "category": "list_query",
+    "difficulty": "medium"
+  },
+  {
+    "question": "신림역 1번 출구 근처 음식점 뭐 있어?",
+    "expected_keywords": [
+      "신림역",
+      "근처"
+    ],
+    "category": "location_specific",
+    "difficulty": "medium"
+  },
+  {
+    "question": "관악구에서 디저트 맛있는 곳은?",
+    "expected_keywords": [
+      "디저트",
+      "카페"
+    ],
+    "category": "recommendation",
+    "difficulty": "easy"
+  },
+  {
+    "question": "혼밥하기 좋은 식당 추천",
+    "expected_keywords": [
+      "혼자",
+      "식당"
+    ],
+    "category": "contextual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "관악구 중식당 중에 짬뽕 맛있는 곳은?",
+    "expected_keywords": [
+      "중식",
+      "짬뽕"
+    ],
+    "category": "category_specific",
+    "difficulty": "medium"
+  },
+  {
+    "question": "서울대 학생들이 자주 가는 맛집",
+    "expected_keywords": [
+      "서울대",
+      "학생"
+    ],
+    "category": "demographic",
+    "difficulty": "hard"
+  },
+  {
+    "question": "관악구에서 늦은 밤에 영업하는 식당은?",
+    "expected_keywords": [
+      "야식",
+      "늦은"
+    ],
+    "category": "time_based",
+    "difficulty": "medium"
+  },
+  {
+    "question": "봉천동 백반집 어디가 괜찮아?",
+    "expected_keywords": [
+      "백반",
+      "봉천동"
+    ],
+    "category": "category_specific",
+    "difficulty": "easy"
+  },
+  {
+    "question": "관악구에서 데이트하기 좋은 식당",
+    "expected_keywords": [
+      "분위기",
+      "데이트"
+    ],
+    "category": "contextual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "신림동과 봉천동 중식당 비교해줘",
+    "expected_keywords": [
+      "중식",
+      "비교",
+      "신림",
+      "봉천"
+    ],
+    "category": "comparison",
+    "difficulty": "hard"
+  },
+  {
+    "question": "관악구 족발집 주소 알려줘",
+    "expected_keywords": [
+      "족발",
+      "주소"
+    ],
+    "category": "information_retrieval",
+    "difficulty": "easy"
+  },
+  {
+    "question": "날씨 추울 때 먹기 좋은 음식점",
+    "expected_keywords": [
+      "따뜻한",
+      "국밥",
+      "찌개"
+    ],
+    "category": "contextual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "관악구에서 프랜차이즈 아닌 개인 맛집 추천",
+    "expected_keywords": [
+      "개인",
+      "로컬"
+    ],
+    "category": "preference",
+    "difficulty": "hard"
+  },
+  {
+    "question": "낙성대역 주변 브런치 카페는?",
+    "expected_keywords": [
+      "낙성대",
+      "브런치",
+      "카페"
+    ],
+    "category": "location_specific",
+    "difficulty": "medium"
+  },
+  {
+    "question": "관악구 술집 중에서 안주 맛있는 곳",
+    "expected_keywords": [
+      "술집",
+      "안주"
+    ],
+    "category": "category_specific",
+    "difficulty": "medium"
+  }
+]

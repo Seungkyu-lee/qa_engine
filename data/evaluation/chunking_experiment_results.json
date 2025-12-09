@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Fixed Size (300자)",
+    "chunk_count": 2,
+    "avg_chunk_size": 179.0,
+    "duration_ms": 0.3190040588378906
+  },
+  {
+    "name": "Fixed Size (600자)",
+    "chunk_count": 1,
+    "avg_chunk_size": 345.0,
+    "duration_ms": 0.10418891906738281
+  },
+  {
+    "name": "Fixed Size (1000자)",
+    "chunk_count": 1,
+    "avg_chunk_size": 345.0,
+    "duration_ms": 0.07390975952148438
+  },
+  {
+    "name": "Semantic (500자)",
+    "chunk_count": 1,
+    "avg_chunk_size": 339.0,
+    "duration_ms": 0.1819133758544922
+  },
+  {
+    "name": "Sentence (3문장)",
+    "chunk_count": 1,
+    "avg_chunk_size": 345.0,
+    "duration_ms": 0.20933151245117188
+  }
+]
